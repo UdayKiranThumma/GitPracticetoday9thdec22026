@@ -1,6 +1,6 @@
 <html>
 <head>
-    <title>My First Git Project modify</title>
+    <title>My First Git Project modify 1</title>
 </head>
 <body>
     <h1>Hello Git and GitHub!</h1>
